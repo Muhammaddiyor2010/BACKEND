@@ -1,0 +1,26 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\ACER\Desktop\FastAPI\Project1\frontend\.npmrc
+5 silly config load:file:C:\Users\ACER\.npmrc
+6 silly config load:file:C:\Users\ACER\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:C:\Users\ACER\Desktop\FastAPI\Project1\frontend\.npm-cache\_logs\2026-02-24T11_07_38_924Z-
+10 verbose logfile C:\Users\ACER\Desktop\FastAPI\Project1\frontend\.npm-cache\_logs\2026-02-24T11_07_38_924Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest vue@^3.5.25
+15 silly packumentCache full:https://registry.npmjs.org/vue cache-miss
+16 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with EACCES
+17 http fetch GET https://registry.npmjs.org/vue attempt 1 failed with EACCES
+18 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with EACCES
+19 http fetch GET https://registry.npmjs.org/vue attempt 2 failed with EACCES
+20 http fetch GET https://registry.npmjs.org/npm attempt 3 failed with EACCES
+21 http fetch GET https://registry.npmjs.org/vue attempt 3 failed with EACCES
+22 silly fetch manifest @vitejs/plugin-vue@^6.0.2
+23 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-vue cache-miss
+24 http fetch GET https://registry.npmjs.org/@vitejs%2fplugin-vue attempt 1 failed with EACCES
+25 http fetch GET https://registry.npmjs.org/@vitejs%2fplugin-vue attempt 2 failed with EACCES
